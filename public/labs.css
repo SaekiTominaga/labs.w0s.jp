@@ -1,15 +1,38 @@
-nav > ul > li + li,
-nav > section > ul > li + li {
+:root {
+	color: #000;
+}
+
+body {
+	margin-block: unset;
+	margin-inline: auto;
+	background-color: #fff;
+	padding: 16px;
+	min-block-size: 100svb;
+	max-inline-size: 1024px;
+	color: inherit;
+}
+
+pre,
+code,
+kbd,
+samp {
+	font-family: ui-monospace, monospace; /* Specifying multiple values prevents the font size from becoming smaller */
+}
+
+body > h1:first-child {
+	margin-block-start: unset;
+}
+
+nav ul {
+	padding-inline-start: 1em;
+}
+
+nav ul ul {
 	margin-block-start: 0.5em;
 }
 
-nav > ul ul,
-nav > section > ul ul {
-	padding-inline-start: 1.5em;
-}
-
-:is(h1, h2, h3, h4, h5, h6) code {
-	font-size: 110%;
+nav li + li {
+	margin-block-start: 1em;
 }
 
 table {
