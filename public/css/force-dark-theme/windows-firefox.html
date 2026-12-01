@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta name="viewport" content="width=device-width" />
+		<meta name="text-scale" content="scale" />
+
+		<title>Force dark theme demo – Windows Firefox</title>
+
+		<link rel="stylesheet" href="/labs.css" />
+
+		<link rel="icon" href="data:," />
+	</head>
+	<body>
+		<h1>Force dark theme demo – Windows Firefox</h1>
+
+		<p>The content on this page was verified in December 2016 using Firefox 161.0 for Windows with setting “Accessibility” – “Website contrast” to ‘Custom’.</p>
+
+		<section>
+			<style>
+				@scope {
+					.button-with-description {
+						display: block flex;
+						flex-wrap: wrap;
+						gap: 10px;
+
+						& button {
+							all: unset;
+							cursor: revert;
+						}
+
+						& :is(button, .description) {
+							border: 5px outset;
+							padding: 0.25em;
+						}
+
+						& .description {
+							border-color: transparent;
+						}
+					}
+				}
+			</style>
+
+			<h2><code>border-color: transparent</code></h2>
+
+			<p>
+				The following is a component that displays button and their description side by side. The button has a 5 pixel border, a 5 pixel transparent border has
+				been added to the description text to match the button's height. In Firefox for Windows, the transparent border around the description is also colored,
+				making it look just like a button.
+			</p>
+
+			<div class="button-with-description">
+				<button type="button">Button</button>
+				<span class="description">Description</span>
+			</div>
+		</section>
+
+		<footer>
+			<p><a href="./">Back</a></p>
+		</footer>
+	</body>
+</html>

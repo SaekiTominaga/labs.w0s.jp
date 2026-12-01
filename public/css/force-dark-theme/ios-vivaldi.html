@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta name="viewport" content="width=device-width" />
+		<meta name="text-scale" content="scale" />
+
+		<title>Force dark theme demo – iOS Vivaldi</title>
+
+		<link rel="stylesheet" href="/labs.css" />
+
+		<link rel="icon" href="data:," />
+	</head>
+	<body>
+		<h1>Force dark theme demo – iOS Vivaldi</h1>
+
+		<p>
+			The content on this page was verified in December 2016 using Vivaldi 8.3.4193.19 for iOS with “Appearance &amp; Theme” – “Force a dark theme on all
+			websites” enabled.
+		</p>
+
+		<section>
+			<h2>Default background color</h2>
+
+			<p>
+				The following frame does not set <code>background-color</code> or <code>color</code> in the authors stylesheet. In Vivaldi for iOS, the background is
+				set to a light gray by default, and the text color turns white due to the dark theme, which significantly reduces the contrast ratio.
+			</p>
+
+			<p><iframe srcdoc='<p lang="en">Text in frame</p>'></iframe></p>
+		</section>
+
+		<section>
+			<h2>Color with the alpha channel</h2>
+
+			<p>
+				The following frame has a <code>background-color</code> with 0% alpha channel (i.e., transparent). In Vivaldi for iOS, the background is set to a light
+				gray by default, and the text color turns white due to the dark theme, which significantly reduces the contrast ratio.
+			</p>
+
+			<p>
+				<iframe
+					srcdoc='
+<style>
+	body {
+		background-color: oklch(0% 0 0deg / 0%);
+		color: oklch(0% 0 0deg);
+	}
+</style>
+<p lang="en">Text in frame</p>'
+				></iframe>
+			</p>
+		</section>
+
+		<section>
+			<style>
+				@scope {
+					.box {
+						box-sizing: border-box;
+						border: 2px solid;
+						background-color: oklch(100% 0 0deg);
+						padding: 8px;
+						inline-size: fit-content;
+						color: oklch(0% 0 0deg);
+
+						@media (prefers-color-scheme: dark) {
+							background-color: oklch(0% 0 0deg);
+							color: oklch(100% 0 0deg);
+						}
+					}
+				}
+			</style>
+
+			<h2><code>prefers-color-scheme: dark</code></h2>
+
+			<p>
+				The following box uses the CSS <code>prefers-color-scheme</code> media feature, so if the user has the OS set to dark theme, the background will be
+				black. In Vivaldi for iOS, the browser further inverts the colors, so text appears in black on a white background.
+			</p>
+
+			<div class="box">
+				<p>Text in box</p>
+			</div>
+		</section>
+
+		<section>
+			<style>
+				@scope {
+					.box {
+						color-scheme: light dark;
+						box-sizing: border-box;
+						border: 2px solid;
+						background-color: light-dark(#fff, #000);
+						padding: 8px;
+						inline-size: fit-content;
+						color: light-dark(#000, #fff);
+					}
+				}
+			</style>
+
+			<h2><code>light-dark()</code></h2>
+
+			<p>
+				The following box uses the CSS <code>light-dark()</code> function, so if the user has the OS set to dark theme, the background will be black. In Vivaldi
+				for iOS, the browser further inverts the colors, so text appears in black on a white background.
+			</p>
+
+			<div class="box">
+				<p>Text in box</p>
+			</div>
+		</section>
+
+		<footer>
+			<p><a href="./">Back</a></p>
+		</footer>
+	</body>
+</html>

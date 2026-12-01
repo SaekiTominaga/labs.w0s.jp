@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta name="viewport" content="width=device-width" />
+		<meta name="text-scale" content="scale" />
+
+		<title>Force dark theme</title>
+
+		<link rel="stylesheet" href="/labs.css" />
+
+		<link rel="icon" href="data:," />
+	</head>
+	<body>
+		<h1>Force dark theme</h1>
+
+		<nav>
+			<style>
+				@scope {
+					a:not(:any-link) {
+						color: unset; /* Dark Reader, iOS Firefox with Website Dark Mode <https://github.com/darkreader/darkreader/issues/9836> */
+					}
+				}
+			</style>
+
+			<ul>
+				<li><a href="windows-firefox.html">Windows Firefox</a></li>
+				<li><a>Windows Vivaldi</a> <small>(No issues related to the force dark theme)</small></li>
+				<li><a href="windows-edge.html">Windows Edge</a> <small>(No issues related to the force dark theme)</small></li>
+				<li><a>Linux Ladybird (Alpha 2026.48.2)</a> <small>(No issues related to the force dark theme)</small></li>
+				<li><a>iOS Safari (27.3 Beta 2)</a> <small>(No issues related to the force dark theme)</small></li>
+				<li><a href="ios-vivaldi.html">iOS Vivaldi</a></li>
+				<li><a href="ios-firefox.html">iOS Firefox</a></li>
+				<li><a href="ios-edge.html">iOS Edge</a></li>
+				<li><a>Android Vivaldi</a> <small>(No issues related to the force dark theme)</small></li>
+				<li><a>Android Edge</a> <small>(No issues related to the force dark theme)</small></li>
+			</ul>
+		</nav>
+
+		<footer>
+			<p><a href="../../">Back</a></p>
+		</footer>
+	</body>
+</html>
