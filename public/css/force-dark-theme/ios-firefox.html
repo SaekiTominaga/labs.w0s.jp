@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta name="viewport" content="width=device-width" />
+		<meta name="text-scale" content="scale" />
+
+		<title>Force dark theme demo – iOS Firefox</title>
+
+		<link rel="stylesheet" href="/labs.css" />
+
+		<link rel="icon" href="data:," />
+	</head>
+	<body>
+		<h1>Force dark theme demo – iOS Firefox</h1>
+
+		<p>The content on this page was verified in December 2016 using Firefox 161.1 (81395) for iOS with “Appearance” – “Website Dark Mode” enabled.</p>
+
+		<section>
+			<style>
+				@scope {
+					li {
+						inline-size: fit-content;
+					}
+				}
+			</style>
+
+			<h2>Color functions</h2>
+
+			<p>
+				Each list has a white background and red text. In Firefox for iOS, there is a bug that causes the background color of <code>lab()</code>,
+				<code>lch()</code>, <code>oklab()</code>, and <code>oklch()</code> to turn white.
+			</p>
+
+			<ul>
+				<li style="background-color: #fff; color: #f00">HEX</li>
+				<li style="background-color: hsl(324deg 0% 100%); color: hsl(0deg 100% 50%)"><code>hsl()</code></li>
+				<li style="background-color: hwb(0deg 100% 0%); color: hwb(0deg 0% 0%)"><code>hwb()</code></li>
+				<li style="background-color: rgb(255 255 255); color: rgb(255 0 0)"><code>rgb()</code></li>
+				<li style="background-color: lab(100% 0 0); color: lab(53.24% 80.09 67.2)"><code>lab()</code></li>
+				<li style="background-color: lch(100% 0 0deg); color: lch(54.3% 106.83 40.85deg)"><code>lch()</code></li>
+				<li style="background-color: oklab(100% 0 0); color: oklab(62.8% 0.2248 0.1258)"><code>oklab()</code></li>
+				<li style="background-color: oklch(100% 0 0deg); color: oklch(62.8% 0.2577 29.23deg)"><code>oklch()</code></li>
+			</ul>
+		</section>
+
+		<section>
+			<style>
+				@layer {
+					@scope {
+						.box {
+							box-sizing: border-box;
+							border: 2px solid;
+							background-color: #fff;
+							padding: 8px;
+							inline-size: fit-content;
+							color: #000;
+						}
+					}
+				}
+			</style>
+
+			<h2><code>@layer</code></h2>
+
+			<p>
+				The following box uses the CSS <code>@layer</code> rule and is set to have a white background and black text. In Firefox for iOS, the force dark theme
+				will not be applied, and the background will remain white.
+			</p>
+
+			<div class="box">
+				<p>Text in box</p>
+			</div>
+		</section>
+
+		<section>
+			<h2><code>a</code> element without an <code>href</code> attribute</h2>
+
+			<p>
+				The following text are markup using <code>&lt;a&gt;</code> element without an <code>href</code> attribute. Normally, the text should appear in white,
+				but in Firefox for iOS, it appears in blue, as if it were a link.
+			</p>
+
+			<p><a>Text (not a link)</a></p>
+		</section>
+
+		<section>
+			<h2>Frame</h2>
+
+			<p>In Firefox for iOS, the force dark theme does not apply to areas within frames.</p>
+
+			<p>
+				<iframe
+					srcdoc='
+<style>
+	body {
+		margin: unset;
+		padding: 8px;
+		background-color: #fff;
+		color: #000;
+	}
+</style>
+<p lang="en">Text in frame</p>'
+				></iframe>
+			</p>
+		</section>
+
+		<footer>
+			<p><a href="./">Back</a></p>
+		</footer>
+	</body>
+</html>
