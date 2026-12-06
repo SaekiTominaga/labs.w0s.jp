@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta name="viewport" content="width=device-width" />
+		<meta name="text-scale" content="scale" />
+
+		<title>Force dark theme demo – Linux Ladybird</title>
+
+		<link rel="stylesheet" href="/labs.css" />
+
+		<link rel="icon" href="data:," />
+	</head>
+	<body>
+		<h1>Force dark theme demo – Linux Ladybird</h1>
+
+		<p>
+			The content on this page was verified in December 2026 using Ladybird 2026.48.2 (Alpha) for Linux with setting “Appearance” – “Force dark mode” enabled.
+		</p>
+
+		<section>
+			<style>
+				@scope {
+					.box {
+						border: 2px solid;
+						background-image: url('bg-black.png');
+						padding: 8px;
+						inline-size: fit-content;
+						color: #ccc;
+					}
+				}
+			</style>
+
+			<h2>Black background image</h2>
+
+			<p>
+				The following box has a black image set as its background. In Ladybird for Linux, since the image color is inverted while the text color remains
+				unchanged, the contrast ratio decreases.
+			</p>
+
+			<div class="box">
+				<p>Text in box</p>
+			</div>
+		</section>
+
+		<footer>
+			<p><a href="./">Back</a></p>
+		</footer>
+	</body>
+</html>
