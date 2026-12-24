@@ -9,25 +9,19 @@
 		<link rel="stylesheet" href="/labs.css" />
 		<style>
 			nav {
-				display: block flex;
-				flex-wrap: wrap;
+				display: block grid;
+				grid-template-columns: repeat(auto-fill, minmax(16em, 1fr));
 				gap: 30px;
 				margin-block-start: 2em;
 			}
 
 			nav h2,
 			nav h3 {
-				margin: 0;
+				margin-block: unset;
 			}
 
 			nav > h2 {
-				flex-basis: 100%;
-				flex-grow: 0;
-			}
-
-			nav > section {
-				flex-basis: min(20em, 100%);
-				flex-grow: 0;
+				grid-column: 1 / -1;
 			}
 		</style>
 
