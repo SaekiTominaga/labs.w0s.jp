@@ -167,8 +167,8 @@ importers:
   .:
     devDependencies:
       '@markuplint/php-parser':
-        specifier: '=5.9.0'
-        version: 5.9.0(supports-color@10.2.2)
+        specifier: '=5.11.0'
+        version: 5.11.0(supports-color@10.2.2)
       '@w0s/oxlint-config':
         specifier: '=1.0.9'
         version: 1.0.9(oxlint-plugin-safely-storage@1.0.2(@oxlint/plugins@1.80.0)(oxlint@1.85.0(oxlint-tsgolint@7.0.2001)))(oxlint-tsgolint@7.0.2001)(oxlint@1.85.0(oxlint-tsgolint@7.0.2001))
@@ -493,6 +493,10 @@ packages:
     resolution: {integrity: sha512-D0GSItXmdZAfrJOMCV46Gx3kOl8w4rWX4qyCfQ7WC94eK20bRyDCYhy2BD9bU3/T8FFCz6z2NZlDx7VZLKIl8w==}
     engines: {node: '>=24'}
 
+  '@markuplint/ml-spec@5.11.0':
+    resolution: {integrity: sha512-D0GSItXmdZAfrJOMCV46Gx3kOl8w4rWX4qyCfQ7WC94eK20bRyDCYhy2BD9bU3/T8FFCz6z2NZlDx7VZLKIl8w==}
+    engines: {node: '>=24'}
+
   '@markuplint/ml-spec@5.4.0':
     resolution: {integrity: sha512-KKJe32rKupQqQWczlhru0rGy3DvZA2RXBK1c/mTigrrDPylCdndn6GXYYJdbEnQOn4wqJ1fH2Ev84djRDXZgmg==}
     engines: {node: '>=24'}
@@ -513,8 +517,8 @@ packages:
     resolution: {integrity: sha512-1vegLG/AP4/gESF4ZnfFmATvTiT/kSxB2cHZvnD/9i9Q2m5O6dwIcS+aOeeQznBxK4ILD9cO3UFf802XEM7HYQ==}
     engines: {node: '>=24'}
 
-  '@markuplint/php-parser@5.9.0':
-    resolution: {integrity: sha512-1JoVDYpG1dhg1xJH18QEn0nq0fwd/q+6QwSVs5tQ3hVU2h1hfCuhURGHBwCMFf4RsNOQK/VxHUUMf1LRalrEFA==}
+  '@markuplint/php-parser@5.11.0':
+    resolution: {integrity: sha512-R5h6pOBQwnz6WKdrVo5aLzmuhCzzMBUl18ku8aFu760JgRdx4rhxzPcSuaOx/W5vuIx3M6srMxViUOZ/KM2ZIA==}
     engines: {node: '>=24'}
 
   '@markuplint/pretenders@5.4.0':
@@ -2289,6 +2293,16 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  '@markuplint/ml-spec@5.11.0(supports-color@10.2.2)':
+    dependencies:
+      '@markuplint/ml-ast': 5.10.0
+      '@markuplint/shared': 5.9.0
+      '@markuplint/types': 5.11.0(supports-color@10.2.2)
+      is-plain-object: 5.1.0
+      type-fest: 6.0.3
+    transitivePeerDependencies:
+      - supports-color
+
   '@markuplint/ml-spec@5.4.0(supports-color@10.2.2)':
     dependencies:
       '@markuplint/ml-ast': 5.3.0
@@ -2346,9 +2360,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@markuplint/php-parser@5.9.0(supports-color@10.2.2)':
+  '@markuplint/php-parser@5.11.0(supports-color@10.2.2)':
     dependencies:
-      '@markuplint/html-parser': 5.9.0(supports-color@10.2.2)
+      '@markuplint/html-parser': 5.11.0(supports-color@10.2.2)
     transitivePeerDependencies:
       - supports-color
 
